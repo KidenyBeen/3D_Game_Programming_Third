@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project>
+  <ProjectOutputs>
+    <ProjectOutput>
+      <FullPath>C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제03번\Direct03RP\x64\Release\Direct03RP.exe</FullPath>
+    </ProjectOutput>
+  </ProjectOutputs>
+  <ContentFiles>
+    <ContentFile>
+      <FullPath>C:\Users\ajm12\OneDrive\바탕 화면\과제\3D게임프로그래밍\과제03번\Direct03RP\x64\Release\Shaders.cso</FullPath>
+    </ContentFile>
+  </ContentFiles>
+  <SatelliteDlls />
+  <NonRecipeFileRefs />
+</Project>
